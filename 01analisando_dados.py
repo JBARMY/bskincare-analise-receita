@@ -32,7 +32,7 @@ class Produtos:
     def grafico_receita(self, pasta="imagens"):
         self.calculando_receita()
 
-        os.makedirs(pasta, exist_ok=True)  # ✅ Cria a pasta automaticamente se não existir
+        os.makedirs(pasta, exist_ok=True)  
 
         df_ordenado = self.produto.sort_values("Receita Total", ascending=True)
 
@@ -58,7 +58,7 @@ class Produtos:
 
         plt.tight_layout()
         caminho = os.path.join(pasta, "grafico_receita.png")
-        plt.savefig(caminho, dpi=150, bbox_inches="tight")  # ✅ Salva na pasta
+        plt.savefig(caminho, dpi=150, bbox_inches="tight")  
         print(f"\n=== Gráfico salvo em: {caminho} ===")
         plt.show()
 
